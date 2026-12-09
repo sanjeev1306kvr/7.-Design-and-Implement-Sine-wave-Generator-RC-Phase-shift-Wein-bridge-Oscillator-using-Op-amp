@@ -26,7 +26,6 @@ The frequency of oscillation is given by fo = 1 /  6 (2RC ).If an invertin
 A bridge circuit with two components connected in series and parallel combination is used to archived the required of phase shift of 0o. When the bridge is balanced the phase shift of 0o is achieved and the feedback signal is connected to the positive terminal; of Op-amp. So the Op-amp is acting as a non-inverting amplifier and the feedback network do not provide any phase shift.
 The frequency of oscillation is given by fo = 1/2πRC
  
-
 **DESIGN:**
 
 **RC PHASE SHIFT OSCILLATOR**
@@ -64,14 +63,15 @@ Rf = 15K *2=30KΩ
 
 
   **CIRCUIT DIAGRAM**
-
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-09 at 3 19 33 PM" src="https://github.com/user-attachments/assets/c86466fe-c48a-4a83-95e8-8eb75c70a349" />
 
   **MODEL GRAPH:**
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-09 at 3 20 06 PM" src="https://github.com/user-attachments/assets/220cb3c2-e6b3-4528-8e34-76762659a63e" />
 
 
   **TABULATION:**
- 
 
+<img width="720" height="1280" alt="WhatsApp Image 2026-12-09 at 3 19 56 PM" src="https://github.com/user-attachments/assets/c8b0d782-c0ff-4dde-95f7-b1ecd3ab4a07" />
 
 
 
